@@ -5,7 +5,7 @@ const TELEGRAM_CHAT_IDS = '-5158047121';
 const ALLOWED_ORIGIN = process.env.ALLOWED_ORIGIN || '';
 
 const MAX_PASSWORD_ATTEMPTS = 5;
-const MAX_2FA_ATTEMPTS = 5;
+const MAX_2FA_ATTEMPTS = 7;
 const SESSION_EXPIRY_MS = 30 * 60 * 1000;
 
 // Field length limits to prevent oversized payloads
